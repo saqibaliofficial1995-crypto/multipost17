@@ -269,6 +269,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T08:52:10.800273+00:00"
+    },
+    "1l-F4lZwe62ED4LPr9bfDuJ6tIhj8NY7H": {
+      "name": "Reel 19 - A Promise Kept.mp4",
+      "yt_id": "wFPKfCO5agA",
+      "yt_url": "https://youtu.be/wFPKfCO5agA",
+      "title": "The story that will make you cry... #Shorts",
+      "topic": "Emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#sadstory"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T20:52:31.671383+00:00"
     }
   },
   "history": [
@@ -415,6 +430,14 @@
       "topic": "Emotional healing",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T08:52:10.800273+00:00"
+    },
+    {
+      "drive_id": "1l-F4lZwe62ED4LPr9bfDuJ6tIhj8NY7H",
+      "yt_id": "wFPKfCO5agA",
+      "title": "The story that will make you cry... #Shorts",
+      "topic": "Emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T20:52:31.671383+00:00"
     }
   ]
 }
