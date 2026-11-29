@@ -284,6 +284,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T20:52:31.671383+00:00"
+    },
+    "1-xvvSdzFi362GiIQ7Ccmkicyg6EXyo6N": {
+      "name": "Reel 20 - The Home You Grew Up In.mp4",
+      "yt_id": "ttHMrgAkG7M",
+      "yt_url": "https://youtu.be/ttHMrgAkG7M",
+      "title": "The house on the hill is waiting for you... #Shorts",
+      "topic": "Emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-29T08:40:31.621154+00:00"
     }
   },
   "history": [
@@ -438,6 +453,14 @@
       "topic": "Emotional animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T20:52:31.671383+00:00"
+    },
+    {
+      "drive_id": "1-xvvSdzFi362GiIQ7Ccmkicyg6EXyo6N",
+      "yt_id": "ttHMrgAkG7M",
+      "title": "The house on the hill is waiting for you... #Shorts",
+      "topic": "Emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-29T08:40:31.621154+00:00"
     }
   ]
 }
