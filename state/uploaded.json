@@ -359,6 +359,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-02T04:32:49.716293+00:00"
+    },
+    "1yB9_8TK_6Jbdw2aHHFKWA2cXEI5uSt3d": {
+      "name": "Reel 25 - The Middle Child.mp4",
+      "yt_id": "3lxlH3e2gOk",
+      "yt_url": "https://youtu.be/3lxlH3e2gOk",
+      "title": "The secret to a happy life... #Shorts",
+      "topic": "gratitude animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#gratitude",
+        "#lifelessons",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-03T08:57:06.711290+00:00"
     }
   },
   "history": [
@@ -553,6 +568,14 @@
       "topic": "emotional animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-02T04:32:49.716293+00:00"
+    },
+    {
+      "drive_id": "1yB9_8TK_6Jbdw2aHHFKWA2cXEI5uSt3d",
+      "yt_id": "3lxlH3e2gOk",
+      "title": "The secret to a happy life... #Shorts",
+      "topic": "gratitude animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-03T08:57:06.711290+00:00"
     }
   ]
 }
