@@ -374,6 +374,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-03T08:57:06.711290+00:00"
+    },
+    "1BOU6pQRq_IyUnYONM5_YFFH8K2PYZ0Ft": {
+      "name": "Reel 26 - Overthinking.mp4",
+      "yt_id": "1GX-eEPPvDw",
+      "yt_url": "https://youtu.be/1GX-eEPPvDw",
+      "title": "The truth about what you said... #Shorts",
+      "topic": "motivational animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#motivation",
+        "#mindset"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T08:18:19.869936+00:00"
     }
   },
   "history": [
@@ -576,6 +591,14 @@
       "topic": "gratitude animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-03T08:57:06.711290+00:00"
+    },
+    {
+      "drive_id": "1BOU6pQRq_IyUnYONM5_YFFH8K2PYZ0Ft",
+      "yt_id": "1GX-eEPPvDw",
+      "title": "The truth about what you said... #Shorts",
+      "topic": "motivational animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T08:18:19.869936+00:00"
     }
   ]
 }
