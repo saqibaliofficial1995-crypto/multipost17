@@ -389,6 +389,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T08:18:19.869936+00:00"
+    },
+    "1f_vasVyvc4w2-c9VEScigOEKI32C19J8": {
+      "name": "Reel 27 - The Apology You Owe Yourself.mp4",
+      "yt_id": "O1zKa5va2Io",
+      "yt_url": "https://youtu.be/O1zKa5va2Io",
+      "title": "You are not too sensitive, you are special #Shorts",
+      "topic": "Mental Health Motivation",
+      "tags_count": 12,
+      "hashtags": [
+        "#motivation",
+        "#mentalhealth",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-04T21:27:52.501098+00:00"
     }
   },
   "history": [
@@ -599,6 +614,14 @@
       "topic": "motivational animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T08:18:19.869936+00:00"
+    },
+    {
+      "drive_id": "1f_vasVyvc4w2-c9VEScigOEKI32C19J8",
+      "yt_id": "O1zKa5va2Io",
+      "title": "You are not too sensitive, you are special #Shorts",
+      "topic": "Mental Health Motivation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-04T21:27:52.501098+00:00"
     }
   ]
 }
