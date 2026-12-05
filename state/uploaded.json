@@ -404,6 +404,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T21:27:52.501098+00:00"
+    },
+    "1YHAjFP46EhPMgZ1la8ot3o3lWVQxHvBz": {
+      "name": "Reel 28 - The Friend Who Left Without Saying Goodbye.mp4",
+      "yt_id": "h98hTi878hU",
+      "yt_url": "https://youtu.be/h98hTi878hU",
+      "title": "The silence that changed everything... #Shorts",
+      "topic": "Dark mystery animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#mystery",
+        "#storytime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T08:58:16.290264+00:00"
     }
   },
   "history": [
@@ -622,6 +637,14 @@
       "topic": "Mental Health Motivation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T21:27:52.501098+00:00"
+    },
+    {
+      "drive_id": "1YHAjFP46EhPMgZ1la8ot3o3lWVQxHvBz",
+      "yt_id": "h98hTi878hU",
+      "title": "The silence that changed everything... #Shorts",
+      "topic": "Dark mystery animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T08:58:16.290264+00:00"
     }
   ]
 }
