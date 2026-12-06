@@ -449,6 +449,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-06T08:46:57.800568+00:00"
+    },
+    "18deNtS_kcv6_Tl1I7LJppMfZzqTUfXhc": {
+      "name": "Reel 31 - The Night You Almost Gave Up.mp4",
+      "yt_id": "MluiAKh34G4",
+      "yt_url": "https://youtu.be/MluiAKh34G4",
+      "title": "The moment everything changes... #Shorts",
+      "topic": "Motivational animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#motivation",
+        "#inspiration",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-06T21:15:40.551384+00:00"
     }
   },
   "history": [
@@ -691,6 +706,14 @@
       "topic": "Emotional stick figure animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-06T08:46:57.800568+00:00"
+    },
+    {
+      "drive_id": "18deNtS_kcv6_Tl1I7LJppMfZzqTUfXhc",
+      "yt_id": "MluiAKh34G4",
+      "title": "The moment everything changes... #Shorts",
+      "topic": "Motivational animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-06T21:15:40.551384+00:00"
     }
   ]
 }
