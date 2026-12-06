@@ -434,6 +434,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T21:16:29.361295+00:00"
+    },
+    "10NG2WyW2hUHL-A3WhsosqyxEYTVQ611N": {
+      "name": "Reel 30 - The Person Who Just Listens.mp4",
+      "yt_id": "k-skSqOgjfI",
+      "yt_url": "https://youtu.be/k-skSqOgjfI",
+      "title": "The moment everything finally makes sense... #Shorts",
+      "topic": "Emotional stick figure animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#emotional"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-06T08:46:57.800568+00:00"
     }
   },
   "history": [
@@ -668,6 +683,14 @@
       "topic": "Psychology animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T21:16:29.361295+00:00"
+    },
+    {
+      "drive_id": "10NG2WyW2hUHL-A3WhsosqyxEYTVQ611N",
+      "yt_id": "k-skSqOgjfI",
+      "title": "The moment everything finally makes sense... #Shorts",
+      "topic": "Emotional stick figure animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-06T08:46:57.800568+00:00"
     }
   ]
 }
