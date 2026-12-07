@@ -464,6 +464,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-06T21:15:40.551384+00:00"
+    },
+    "1EfL4iF6zJ-Go8BEb6hFcSfUkmKG_KVow": {
+      "name": "Reel 32 - The Smile You Hide.mp4",
+      "yt_id": "VWXPTpuoIss",
+      "yt_url": "https://youtu.be/VWXPTpuoIss",
+      "title": "The truth behind the smile... #Shorts",
+      "topic": "Emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animation",
+        "#mentalhealth"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-07T09:44:23.290662+00:00"
     }
   },
   "history": [
@@ -714,6 +729,14 @@
       "topic": "Motivational animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-06T21:15:40.551384+00:00"
+    },
+    {
+      "drive_id": "1EfL4iF6zJ-Go8BEb6hFcSfUkmKG_KVow",
+      "yt_id": "VWXPTpuoIss",
+      "title": "The truth behind the smile... #Shorts",
+      "topic": "Emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-07T09:44:23.290662+00:00"
     }
   ]
 }
