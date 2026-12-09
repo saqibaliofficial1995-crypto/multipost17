@@ -509,6 +509,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T19:28:24.857088+00:00"
+    },
+    "1i7ciwKGgHPSgXMvh49lktAdw-y7iA6oZ": {
+      "name": "Reel 35 - The Weight of Expectations.mp4",
+      "yt_id": "TT5Qnjcu2Wk",
+      "yt_url": "https://youtu.be/TT5Qnjcu2Wk",
+      "title": "The truth about people-pleasing... #Shorts",
+      "topic": "emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#mentalhealth",
+        "#motivation"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-09T12:40:11.086112+00:00"
     }
   },
   "history": [
@@ -783,6 +798,14 @@
       "topic": "inner child healing",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T19:28:24.857088+00:00"
+    },
+    {
+      "drive_id": "1i7ciwKGgHPSgXMvh49lktAdw-y7iA6oZ",
+      "yt_id": "TT5Qnjcu2Wk",
+      "title": "The truth about people-pleasing... #Shorts",
+      "topic": "emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-09T12:40:11.086112+00:00"
     }
   ]
 }
