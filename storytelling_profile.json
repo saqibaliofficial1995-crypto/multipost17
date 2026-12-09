@@ -14,5 +14,30 @@
   "watermark": "@mindstories",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a smooth, thoughtful, resonant male voice with engaging storytelling presence \u2014 captivating and clear, never dull:"
+  "style": "Read aloud in a smooth, thoughtful, resonant male voice with engaging storytelling presence \u2014 captivating and clear, never dull:",
+  "visual": {
+    "style_label": "Deep Philosophy Serif \u2022 Centered Minimal Phrase",
+    "caption_mode": "italic_story",
+    "font_name": "DejaVu Serif",
+    "font_size": 50,
+    "primary_color": "&H00D8F0FF&",
+    "highlight_color": "&H0080E5FF&",
+    "outline_color": "&H00000000&",
+    "bold": false,
+    "italic": true,
+    "border_style": 1,
+    "outline": 3,
+    "shadow": 4,
+    "alignment": 5,
+    "margin_v": 0,
+    "margin_lr": 100,
+    "text_case": "sentence",
+    "words_per_chunk": 5,
+    "max_chars": 34,
+    "watermark": "MIND STORIES",
+    "wm_align": 8,
+    "wm_margin_v": 115,
+    "wm_margin_lr": 50,
+    "wm_size": 26
+  }
 }
