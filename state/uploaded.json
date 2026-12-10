@@ -524,6 +524,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-09T12:40:11.086112+00:00"
+    },
+    "1vDko4b0U-BXzvybr1fT0tNeQoBhgJAku": {
+      "name": "Reel 36 - The Person You Pretend to Be.mp4",
+      "yt_id": "XXLdleV0rQQ",
+      "yt_url": "https://youtu.be/XXLdleV0rQQ",
+      "title": "The truth about people-pleasing... #Shorts",
+      "topic": "people pleasing",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#mentalhealth",
+        "#animation"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-10T04:05:19.521997+00:00"
     }
   },
   "history": [
@@ -806,6 +821,14 @@
       "topic": "emotional animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-09T12:40:11.086112+00:00"
+    },
+    {
+      "drive_id": "1vDko4b0U-BXzvybr1fT0tNeQoBhgJAku",
+      "yt_id": "XXLdleV0rQQ",
+      "title": "The truth about people-pleasing... #Shorts",
+      "topic": "people pleasing",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-10T04:05:19.521997+00:00"
     }
   ]
 }
