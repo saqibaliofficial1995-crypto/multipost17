@@ -554,6 +554,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-11T00:00:12.387688+00:00"
+    },
+    "1pD_PPGhedc7HPM9xgaE6D-_SkEez33rQ": {
+      "name": "Reel 38 - When You Finally Choose Yourself.mp4",
+      "yt_id": "RtvMNGblT-M",
+      "yt_url": "https://youtu.be/RtvMNGblT-M",
+      "title": "You are not alone in the dark... #Shorts",
+      "topic": "Mental Health Motivation",
+      "tags_count": 12,
+      "hashtags": [
+        "#motivation",
+        "#mentalhealth",
+        "#shorts"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-11T16:19:48.832042+00:00"
     }
   },
   "history": [
@@ -852,6 +867,14 @@
       "topic": "motivational animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-11T00:00:12.387688+00:00"
+    },
+    {
+      "drive_id": "1pD_PPGhedc7HPM9xgaE6D-_SkEez33rQ",
+      "yt_id": "RtvMNGblT-M",
+      "title": "You are not alone in the dark... #Shorts",
+      "topic": "Mental Health Motivation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-11T16:19:48.832042+00:00"
     }
   ]
 }
